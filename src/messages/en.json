@@ -3,20 +3,86 @@
     "title": "Admin Page",
     "description": "If you see this page, you are logged in as an admin."
   },
-  "HomePage": {
-    "title": "Next.js Craft Template",
-    "description": "A template for Next.js projects that include Next-Auth, Next-Intl and TailwindCSS"
-  },
   "Header": {
     "hello": "Hello",
     "logout": "Logout",
     "login": "Login",
     "openUserMenu": "Open user menu",
-    "openMainMenu": "Open main menu"
+    "openMainMenu": "Open main menu",
+    "navigation": {
+      "features": "Features",
+      "pricing": "Pricing",
+      "testimonials": "Testimonials"
+    }
+  },
+  "HomePage": {
+    "title": "Prepare, mix, invoice — inhale !",
+    "description": "Simplify your billing process with our user-friendly and easy-to-use tool.",
+    "cta": "Try for free",
+    "features": {
+      "title": "Create and send invoices in one click",
+      "accent": "Everything you need",
+      "description": "Don't waste time jumping between multiple tools: our generator takes care of the creation, personalization and sending of your invoices.",
+      "creation": {
+        "title": "Unlimited invoice creation.",
+        "sub": "Generate as many invoices as you want, without restrictions."
+      },
+      "history": {
+        "title": "Centralized history.",
+        "sub": "Check the complete history of your invoices."
+      },
+      "mailing": {
+        "title": "Mailing clients.",
+        "sub": "Send invoices directly to your clients from the interface."
+      },
+      "customization": {
+        "title": "Customizable templates.",
+        "sub": "Choose and modify your entities, fonts and colors for each invoice template."
+      },
+      "download": {
+        "title": "Instant download.",
+        "sub": "Retrieve your invoices in PDF format, ready for sending or archiving."
+      },
+      "security": {
+        "title": "Security and compliance.",
+        "sub": "Your personal data is entirely confidential."
+      }
+    },
+    "pricing": {
+      "title": "A simple and transparent offer",
+      "accent": "Prices",
+      "description": "Select the plan that corresponds to your needs: enjoy a free version to get started, and switch to the Pro plan to lift all limitations.",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "recurrence": "month",
+      "selectPlan": "Select the plan",
+      "currentPlan": "Current plan",
+      "freemium": {
+        "title": "Free",
+        "description": "The essentials to discover the service.",
+        "feature1": "Create 3 invoices",
+        "feature2": "1 template",
+        "feature3": "PDF download",
+        "feature4": "Local storage"
+      },
+      "premium": {
+        "title": "Pro",
+        "description": "All the features available.",
+        "feature1": "Unlimited invoices",
+        "feature2": "Customizable templates",
+        "feature3": "Full history",
+        "feature4": "Client mailing"
+      }
+    },
+    "testimonials": {
+      "title": "We have helped thousands of extraordinary people.",
+      "accent": "Testimonials"
+    }
   },
   "LocaleSwitch": {
-    "label": "Change language",
-    "locale": "{locale, select, fr {🇫🇷} en {🇺🇸} other {Unknown}}"
+    "english": "EN",
+    "french": "FR",
+    "switchAria": "Basculer la langue. Anglais à gauche, Français à droite."
   },
   "ThemeToggle": {
     "label": "Toggle theme",
