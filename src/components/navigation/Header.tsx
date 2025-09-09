@@ -7,41 +7,55 @@ import {
   DisclosurePanel,
   DisclosureButton,
 } from "@headlessui/react";
+import {
+  XIcon,
+  ListIcon,
+  SignInIcon,
+  SignOutIcon,
+} from "@phosphor-icons/react";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 import Logo from "../commons/Logo";
 import { useTranslations } from "next-intl";
-import ThemeToggle from "../commons/ThemeToggle";
 import LocaleSwitch from "../commons/LocaleSwitch";
 import { Link, usePathname } from "@/i18n/navigation";
+import { navigationLinks } from "@/lib/navigationLinks";
 import MaxWidthWrapper from "../commons/MaxWidthWrapper";
 import { useSession, signIn, signOut } from "next-auth/react";
-import { List, SignIn, SignOut, X } from "@phosphor-icons/react";
 
 export default function Header() {
   const pathname = usePathname();
   const { data: session } = useSession();
   const t = useTranslations("Header");
 
-  console.log(session);
-
   return (
-    <Disclosure as="nav" className={"fixed inset-x-0 top-0 z-50 bg-background"}>
+    <Disclosure as="nav" className="fixed inset-x-0 top-0 z-50 bg-background">
       {/* Header */}
       <MaxWidthWrapper>
         <header className="h-header flex justify-between items-center">
           <div className="flex">
             <Logo />
+          </div>
 
-            {/* Navigation */}
-            <div className="hidden sm:ml-6 sm:flex sm:space-x-8">
-              {/** Here goes the navigation links */}
-            </div>
+          {/* Navigation */}
+          <div className="hidden sm:ml-6 sm:flex sm:space-x-8 items-center">
+            {navigationLinks.map((link) => (
+              <Link
+                key={link.id}
+                href={link.href}
+                className={cn(
+                  pathname === link.href
+                    ? "text-foreground font-bold"
+                    : "text-foreground/60 font-medium"
+                )}
+              >
+                {t(`navigation.${link.id}`)}
+              </Link>
+            ))}
           </div>
 
           {/* Lang & Theme */}
           <div className="hidden sm:ml-6 sm:flex sm:items-center sm:gap-4">
-            <ThemeToggle />
             <LocaleSwitch />
 
             {/* DropDown */}
@@ -84,7 +98,7 @@ export default function Header() {
                       className="cursor-pointer flex items-center gap-2 w-full px-4 pt-2.5 pb-2 text-sm data-[focus]:bg-alternative data-[focus]:text-background"
                       onClick={() => signOut()}
                     >
-                      <SignOut size={20} weight="bold" />
+                      <SignOutIcon size={20} weight="bold" />
                       <span className="hidden md:flex">{t("logout")}</span>
                     </button>
                   </MenuItem>
@@ -92,10 +106,14 @@ export default function Header() {
               </Menu>
             ) : (
               <button
-                className="cursor-pointer text-background bg-alternative hover:bg-foreground duration-150 px-4 py-2 rounded-md"
+                className="cursor-pointer text-sm font-bold border-2 border-foreground font-quicksand px-5 py-2 rounded-full min-w-36 flex items-center justify-center gap-2 hover:bg-alternative/75 hover:border-alternative/75 hover:text-element duration-150"
                 onClick={() => signIn("google")}
               >
-                <SignIn className="flex md:hidden" size={20} weight="bold" />
+                <SignInIcon
+                  className="flex md:hidden"
+                  size={20}
+                  weight="bold"
+                />
                 <span className="hidden md:flex">{t("login")}</span>
               </button>
             )}
@@ -106,11 +124,11 @@ export default function Header() {
             <DisclosureButton className="group relative inline-flex items-center justify-center rounded-md p-2 focus:outline-none">
               <span className="absolute -inset-0.5" />
               <span className="sr-only">{t("openMainMenu")}</span>
-              <List
+              <ListIcon
                 aria-hidden="true"
                 className="block h-6 w-6 group-data-[open]:hidden"
               />
-              <X
+              <XIcon
                 aria-hidden="true"
                 className="hidden h-6 w-6 group-data-[open]:block"
               />

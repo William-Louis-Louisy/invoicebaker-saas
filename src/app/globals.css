@@ -5,35 +5,24 @@
   --color-foreground: var(--foreground);
   --color-alternative: var(--alternative);
   --color-element: var(--element);
-  --color-moon: var(--moon);
-  --color-sun: var(--sun);
+  --color-accent: var(--accent);
+  --color-neutral: var(--neutral);
   --spacing-header: var(--header-h);
   --spacing-page: var(--page-min-h);
+  --font-montserrat: var(--font-montserrat);
+  --font-poppins: var(--font-poppins);
+  --font-quicksand: var(--font-quicksand);
 }
 
 :root {
-  --background: oklch(94.61% 0 0);
-  --foreground: oklch(14.48% 0 0);
-  --alternative: oklch(34.48% 0 0);
-  --element: oklch(84.52% 0 0);
+  --background: oklch(93.37% 0.023 71.78);
+  --foreground: oklch(37.93% 0.128 266.65);
+  --alternative: oklch(68.75% 0.144 255.76);
+  --accent: oklch(75.25% 0.149 26.09);
+  --element: oklch(95.24% 0.001 286.37);
+  --neutral: oklch(53.08% 0.017 298.27);
   --header-h: 4rem;
   --page-min-h: calc(100dvh - var(--header-h));
-}
-
-html[data-theme="dark"] {
-  --background: oklch(14.48% 0 0);
-  --foreground: oklch(94.61% 0 0);
-  --alternative: oklch(74.61% 0 0);
-  --element: oklch(24.78% 0 0);
-
-  color-scheme: dark;
-}
-
-html[data-theme="light"] {
-  --background: oklch(94.61% 0 0);
-  --foreground: oklch(14.48% 0 0);
-  --alternative: oklch(34.48% 0 0);
-  --element: oklch(84.52% 0 0);
 }
 
 @layer base {
@@ -52,8 +41,8 @@ body {
 
 body {
   color: var(--foreground);
+  font-family: var(--font-poppins);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -62,6 +51,10 @@ a {
   text-decoration: none;
 }
 
-h1 {
-  @apply text-4xl font-bold tracking-tight sm:text-6xl;
+h2 {
+  @apply text-[32px] font-montserrat font-bold leading-9;
+}
+
+.cta {
+  @apply inline-flex items-center justify-center rounded-xl px-5 py-3 font-bold text-element shadow-sm bg-accent;
 }

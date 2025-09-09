@@ -3,21 +3,88 @@
     "title": "Page Administrateur",
     "description": "Si vous voyez cette page, vous êtes connecté en tant qu'administrateur."
   },
-  "HomePage": {
-    "title": "Next.js Craft Template",
-    "description": "Un template pour les projets Next.js qui incluent Next-Auth, Next-Intl et TailwindCSS."
-  },
   "Header": {
     "hello": "Bonjour",
     "logout": "Déconnexion",
     "login": "Se connecter",
     "openUserMenu": "Ouvrir le menu utilisateur",
-    "openMainMenu": "Ouvrir le menu principal"
+    "openMainMenu": "Ouvrir le menu principal",
+    "navigation": {
+      "features": "Fonctionnalités",
+      "pricing": "Tarifs",
+      "testimonials": "Témoignages"
+    }
+  },
+  "HomePage": {
+    "title": "Préparez, mélangez, facturez — respirez !",
+    "description": "Simplfifiez votre processus de facturation grace à notre outil convivial et facile à utiliser.",
+    "cta": "Essayez gratuitement",
+    "features": {
+      "title": "Créez et envoyez vos factures en un clic",
+      "accent": "Tout ce dont vous avez besoin",
+      "description": "Ne perdez plus de temps à jongler entre plusieurs outils: notre générateur prend en charge la création, la personnalisation et l'envoi de vos factures.",
+      "creation": {
+        "title": "Création illimitée de factures.",
+        "sub": "Générez autant de factures que vous le souhaitez, sans restriction."
+      },
+      "history": {
+        "title": "Historique centralisé.",
+        "sub": "Consultez l’historique complet de vos factures."
+      },
+      "mailing": {
+        "title": "Mailing clients.",
+        "sub": "Envoyez directement vos factures à vos clients depuis l’interface."
+      },
+      "customization": {
+        "title": "Templates personnalisables.",
+        "sub": "Choisissez et modifiez vos en-têtes, polices et couleurs pour chaque modèle de facture."
+      },
+      "download": {
+        "title": "Téléchargement instatané.",
+        "sub": "Récupérez vos factures au format PDF, prêtes à l’envoi ou à l’archivage."
+      },
+      "security": {
+        "title": "Sécurité et conformité.",
+        "sub": " Vos données personnelles sont entièrement confidentielles."
+      }
+    },
+    "pricing": {
+      "title": "Une offre simple et transparente",
+      "accent": "Tarifs",
+      "description": "Sélectionnez le plan qui correspond à votre besoin: bénéficiez d'une version gratuite pour démarrer, et passez au plan Pro pour lever toutes les limitations.",
+      "monthly": "Mensuel",
+      "yearly": "Annuel",
+      "recurrence": "mois",
+      "selectPlan": "Sélectionner la formule",
+      "currentPlan": "Formule actuelle",
+      "freemium": {
+        "title": "Gratuit",
+        "description": "L'essentiel pour découvrir le service.",
+        "feature1": "Création de 3 factures",
+        "feature2": "1 template",
+        "feature3": "Téléchargement PDF",
+        "feature4": "Stockage local"
+      },
+      "premium": {
+        "title": "Pro",
+        "description": "Toutes les fonctionnalités disponibles.",
+        "feature1": "Factures illimitées",
+        "feature2": "Templates personnalisés",
+        "feature3": "Historique complet",
+        "feature4": "Mailing clients"
+      }
+    },
+    "testimonials": {
+      "title": "Nous avons aidé des milliers de personnes extraordinaires.",
+      "accent": "Témoignages"
+    }
   },
   "LocaleSwitch": {
-    "label": "Changer la langue",
-    "locale": "{locale, select, fr {🇫🇷} en {🇺🇸} other {Inconnu}}"
+    "english": "EN",
+    "french": "FR",
+    "switchAria": "Basculer la langue. Anglais à gauche, Français à droite."
   },
+
   "ThemeToggle": {
     "label": "Changer le thème",
     "light": "Lumineux",
