@@ -3,6 +3,19 @@
     "title": "Admin Page",
     "description": "If you see this page, you are logged in as an admin."
   },
+  "AuthErrors": {
+    "Signin": "An error occurred.",
+    "OAuthSignin": "OAuth error.",
+    "OAuthCallback": "OAuth callback error.",
+    "OAuthCreateAccount": "Error creating the OAuth account.",
+    "EmailCreateAccount": "Error creating the email account.",
+    "Callback": "Callback error.",
+    "OAuthAccountNotLinked": "This email is already linked to another provider.",
+    "EmailSignin": "Error sending the sign-in email.",
+    "CredentialsSignin": "Invalid email or password.",
+    "SessionRequired": "Session required.",
+    "Default": "Unexpected error."
+  },
   "Header": {
     "hello": "Hello",
     "logout": "Logout",
@@ -83,6 +96,35 @@
     "english": "EN",
     "french": "FR",
     "switchAria": "Basculer la langue. Anglais à gauche, Français à droite."
+  },
+  "SignInPage": {
+    "title": "Sign in to your account",
+    "email": "Email",
+    "password": "Password",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password ?",
+    "signIn": "Sign in",
+    "orContinueWith": "Or continue with",
+    "noAccount": "Not a member ?",
+    "createAccount": "Create an account"
+  },
+  "SignUpPage": {
+    "title": "Create an account",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "Email",
+    "password": "Password",
+    "businessName": "Company name (optional)",
+    "signUp": "Create account",
+    "creating": "Creating...",
+    "haveAccount": "Already have an account?",
+    "goSignIn": "Sign in"
+  },
+  "SignupErrors": {
+    "InvalidInput": "Some fields are invalid.",
+    "EmailAlreadyInUse": "This email is already in use.",
+    "ServerError": "Internal server error.",
+    "NetworkError": "Unable to reach the server."
   },
   "ThemeToggle": {
     "label": "Toggle theme",

@@ -1,3 +1,4 @@
+"use client";
 import {
   Menu,
   MenuItem,
@@ -18,15 +19,19 @@ import { cn } from "@/lib/utils";
 import Logo from "../commons/Logo";
 import { useTranslations } from "next-intl";
 import LocaleSwitch from "../commons/LocaleSwitch";
+import { useSession, signOut } from "next-auth/react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { navigationLinks } from "@/lib/navigationLinks";
 import MaxWidthWrapper from "../commons/MaxWidthWrapper";
-import { useSession, signIn, signOut } from "next-auth/react";
 
 export default function Header() {
   const pathname = usePathname();
-  const { data: session } = useSession();
+  const { data: session, status } = useSession();
   const t = useTranslations("Header");
+  const isLoading = status === "loading";
+  const isAuthed = status === "authenticated";
+
+  console.log("SESSION : ", session);
 
   return (
     <Disclosure as="nav" className="fixed inset-x-0 top-0 z-50 bg-background">
@@ -59,7 +64,9 @@ export default function Header() {
             <LocaleSwitch />
 
             {/* DropDown */}
-            {session ? (
+            {isLoading ? (
+              <div className="h-9 w-24 rounded-full bg-foreground/10 animate-pulse" />
+            ) : isAuthed ? (
               <Menu as="div" className="relative">
                 <div>
                   <MenuButton className="relative cursor-pointer flex rounded-full text-sm focus:outline-none border border-transparent hover:border-element duration-150">
@@ -105,9 +112,9 @@ export default function Header() {
                 </MenuItems>
               </Menu>
             ) : (
-              <button
+              <Link
                 className="cursor-pointer text-sm font-bold border-2 border-foreground font-quicksand px-5 py-2 rounded-full min-w-36 flex items-center justify-center gap-2 hover:bg-alternative/75 hover:border-alternative/75 hover:text-element duration-150"
-                onClick={() => signIn("google")}
+                href={"/auth/signin"}
               >
                 <SignInIcon
                   className="flex md:hidden"
@@ -115,7 +122,7 @@ export default function Header() {
                   weight="bold"
                 />
                 <span className="hidden md:flex">{t("login")}</span>
-              </button>
+              </Link>
             )}
           </div>
 

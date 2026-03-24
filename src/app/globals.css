@@ -58,3 +58,7 @@ h2 {
 .cta {
   @apply inline-flex items-center justify-center rounded-xl px-5 py-3 font-bold text-element shadow-sm bg-accent;
 }
+
+.text-input {
+  @apply block w-full px-1 py-1 border-b-2 bg-background/50 sm:text-sm sm:leading-6 focus:border-alternative focus:outline-none;
+}
