@@ -3,6 +3,19 @@
     "title": "Page Administrateur",
     "description": "Si vous voyez cette page, vous êtes connecté en tant qu'administrateur."
   },
+  "AuthErrors": {
+    "Signin": "Une erreur est survenue.",
+    "OAuthSignin": "Erreur OAuth.",
+    "OAuthCallback": "Erreur OAuth (callback).",
+    "OAuthCreateAccount": "Erreur lors de la création du compte OAuth.",
+    "EmailCreateAccount": "Erreur lors de la création du compte par email.",
+    "Callback": "Erreur de callback.",
+    "OAuthAccountNotLinked": "Ce mail est déjà lié à un autre provider.",
+    "EmailSignin": "Erreur d'envoi de lien par email.",
+    "CredentialsSignin": "Email ou mot de passe incorrect.",
+    "SessionRequired": "Session requise.",
+    "Default": "Erreur inattendue."
+  },
   "Header": {
     "hello": "Bonjour",
     "logout": "Déconnexion",
@@ -84,7 +97,35 @@
     "french": "FR",
     "switchAria": "Basculer la langue. Anglais à gauche, Français à droite."
   },
-
+  "SignInPage": {
+    "title": "Connectez-vous  ",
+    "email": "Email",
+    "password": "Mot de passe",
+    "rememberMe": "Se souvenir de moi",
+    "forgotPassword": "Mot de passe oublé ?",
+    "signIn": "Se connecter",
+    "orContinueWith": "Ou continuer avec",
+    "noAccount": "Pas encore membre ?",
+    "createAccount": "Créer un compte"
+  },
+  "SignUpPage": {
+    "title": "Créer un compte",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "email": "Email",
+    "password": "Mot de passe",
+    "businessName": "Nom de l’entreprise (optionnel)",
+    "signUp": "Créer le compte",
+    "creating": "Création...",
+    "haveAccount": "Déjà un compte ?",
+    "goSignIn": "Se connecter"
+  },
+  "SignupErrors": {
+    "InvalidInput": "Certains champs sont invalides.",
+    "EmailAlreadyInUse": "Cet email est déjà utilisé.",
+    "ServerError": "Erreur interne du serveur.",
+    "NetworkError": "Impossible de contacter le serveur."
+  },
   "ThemeToggle": {
     "label": "Changer le thème",
     "light": "Lumineux",
